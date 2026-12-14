@@ -210,14 +210,14 @@ pyflakes = ">=4.0.0,<4.1.0"
 
 [[package]]
 name = "google-ads"
-version = "35.1.0"
+version = "35.2.0"
 description = "Client library for the Google Ads API"
 optional = false
 python-versions = "<3.15,>=3.10"
 groups = ["main"]
 files = [
-    {file = "google_ads-35.1.0-py3-none-any.whl", hash = "sha256:e47e2a58bdd2c1b34066fb060d4298be653a20a1791606f5550b799dd27bbde2"},
-    {file = "google_ads-35.1.0.tar.gz", hash = "sha256:374c22f9ff204879e51b5efb4768f2bd316727f15ef2f70679910a45a69bbaac"},
+    {file = "google_ads-35.2.0-py3-none-any.whl", hash = "sha256:c089104f95d806ef26860bff38be73e0da386f52afda2fd1f97e04e2c5187e28"},
+    {file = "google_ads-35.2.0.tar.gz", hash = "sha256:60af31624b826989c1d30b67c412551728f106c4aa784e3fb53902ef58787c43"},
 ]
 
 [package.dependencies]
@@ -937,4 +937,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10, <3.15"
-content-hash = "35b78329749e83a43a26e6659eb80a65a0af9d01dc4f47765e379545284c27eb"
+content-hash = "972dad037918e0fa23e240b99b3e4434c4aea80cd9f54a06cdf302d5e03cb7dd"
